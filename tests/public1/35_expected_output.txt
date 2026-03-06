@@ -1,0 +1,11 @@
+STARTED y_fail 0
+STARTED z 0
+COMPLETED y_fail 2
+COMPLETED z 2
+STARTED a_dep 2
+FAILED a_dep 2 failed
+FAILED sub_dep 2 dependency_failed
+y_fail: COMPLETED 0 2
+z: COMPLETED 0 2
+a_dep: FAILED failed
+sub_dep: FAILED dependency_failed

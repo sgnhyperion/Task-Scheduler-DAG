@@ -1,0 +1,9 @@
+TASK a 1 10
+TASK b 1 5
+RESOURCE cpu 1
+REQUIRE a cpu 2
+REQUIRE b cpu 1
+RUN
+STATUS a
+STATUS b
+END

@@ -1,0 +1,13 @@
+TASK y_fail 2
+TASK z 2
+TASK a_dep 1
+TASK sub_dep 1
+DEPEND a_dep y_fail
+DEPEND sub_dep a_dep
+FAIL a_dep
+RUN
+STATUS y_fail
+STATUS z
+STATUS a_dep
+STATUS sub_dep
+END

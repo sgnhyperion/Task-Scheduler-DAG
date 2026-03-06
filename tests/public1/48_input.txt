@@ -1,0 +1,13 @@
+TASK a 1
+TASK mid 1
+TASK z_end 1
+DEPEND z_end mid
+DEPEND mid a
+FAIL a
+RETRY a 1
+FAIL mid
+RUN
+STATUS a
+STATUS mid
+STATUS z_end
+END

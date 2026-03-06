@@ -1,0 +1,7 @@
+STARTED b2 0
+FAILED b2 0 failed
+FAILED a1 0 dependency_failed
+FAILED c3 0 dependency_failed
+a1: FAILED dependency_failed
+b2: FAILED failed
+c3: FAILED dependency_failed

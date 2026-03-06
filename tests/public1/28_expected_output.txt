@@ -1,0 +1,8 @@
+STARTED a 0
+COMPLETED a 1
+STARTED b 1
+FAILED b 1 failed
+FAILED c 1 dependency_failed
+a: COMPLETED 0 1
+b: FAILED failed
+c: FAILED dependency_failed

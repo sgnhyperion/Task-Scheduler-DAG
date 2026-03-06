@@ -1,0 +1,15 @@
+TASK aa 1
+TASK bb 1
+TASK cc 1
+TASK dd 1
+DEPEND aa dd
+DEPEND dd cc
+DEPEND cc bb
+FAIL bb
+RETRY bb 1
+RUN
+STATUS aa
+STATUS bb
+STATUS cc
+STATUS dd
+END
